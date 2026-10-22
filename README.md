@@ -1,33 +1,56 @@
-# Hi, I'm Vera Zhang 👋
+Hi, I’m Vera Zhang 👋
 
-CS student @ Bellevue College (prev. University of Washington)
+🎓 Computer Science student at Bellevue College
+💻 Aspiring Software Engineer | Interested in Full-Stack Development, AI & Cloud Computing
 
----
+I enjoy building practical applications, solving real-world problems, and learning new technologies through hands-on projects.
 
-## 💻 Skills
+🛠️ Technical Skills
 
-**Languages:** Python · Java · C++ · JavaScript · HTML/CSS
+Languages: Python, Java, C++, JavaScript, HTML, CSS, SQL
 
-**Frameworks & Tools:** Django · HTMX · Alpine.js · Tailwind CSS · Git · GitHub Actions · REST API · SQLite
+Frameworks & Tools: Django, REST APIs, Tailwind CSS, Alpine.js, Git, GitHub Actions, SQLite
 
----
+Cloud: AWS (Academy coursework and hands-on labs)
 
-## 🚀 Projects
+🚀 Projects
 
-### 🏢 Coetus Visitor Management System
-A full-stack visitor management system built with a team of 3.
-- Built the complete Visitor Kiosk feature (frontend + backend)
-- Implemented CI/CD pipeline with GitHub Actions
-- Integrated SendGrid for email notifications
-- **Tech:** Django · HTMX · Alpine.js · Tailwind · SQLite · SendGrid
-- [View Project](https://github.com/BC-CS410-S26-17410/spring-2026-cs-410-team-project-hufflepuffs)
+🔥 Washington Wildfire Preparedness Dashboard
 
-### 🀄 DailyLOL Chinese
-A fun web app that teaches one Chinese phrase per day with text-to-speech.
-- **Tech:** HTML · CSS · JavaScript · Web Speech API · GitHub Pages
-- [Live Demo](https://rach88cel.github.io/dailylol-chinese/)
+An interactive dashboard built during a Kiro Buildathon to explore historical wildfire patterns across Washington State.
 
----
+* Processed and analyzed 21,927 wildfire incident records using Python.
+* Built interactive maps, charts, and county-level visualizations.
+* Developed a data-driven dashboard to support wildfire preparedness planning.
+* Tech: Python, JavaScript, HTML/CSS, Leaflet.js, Chart.js
 
-## 📫 Contact
-zhangonexing@gmail.com
+View Project
+
+🐾 PawMatch — Dog Adoption Website
+
+A web project inspired by the challenges people face when finding adoptable dogs.
+
+* Built a responsive frontend with dog profiles and adoption-related features.
+* Deployed the website using GitHub Pages.
+* Exploring future features including dog matching, shelter data integration, and community tools.
+* Tech: HTML, CSS, JavaScript, GitHub Pages
+
+🖥️ Coetus Visitor Management System
+
+A full-stack visitor management system developed with a team of three.
+
+* Built the Visitor Kiosk check-in feature, including frontend and backend integration.
+* Implemented CI/CD workflows using GitHub Actions.
+* Integrated SendGrid for email notifications.
+* Tech: Django, HTMX, Alpine.js, Tailwind CSS, SQLite, GitHub Actions, SendGrid
+
+🌱 Currently Learning
+
+* AWS Cloud Services
+* React and Full-Stack Development
+* Statistical Learning and Machine Learning
+* Database Design and SQL
+
+📫 Connect With Me
+
+Feel free to explore my projects and follow my development journey!
